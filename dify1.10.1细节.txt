@@ -1,0 +1,8 @@
+sudo chown -R 1001:1001 volumes/app/storage
+数据库要赋权
+
+sudo rm -rf ./volumes && sudo mv ./dify-1.10.1-fix-1/docker/volumes ./volumes
+复制值文件
+
+dify插件使用国内源
+https://juejin.cn/post/7480777354933272613
